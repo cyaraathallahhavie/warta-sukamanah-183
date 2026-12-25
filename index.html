@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Warta Sukamanah · Kelompok 183 — Sampah Tuntas Pangalengan</title>
+  <meta name="description" content="Liputan pendataan awal dan edukasi pengelolaan sampah rumah tangga di Kp. Hegarmanah RT 04 RW 20, Desa Sukamanah, oleh Kelompok 183 KKN Tematik Telkom University." />
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Google Fonts: Newsreader (Serif editorial) & Plus Jakarta Sans (Sans-serif bersih) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            paper: '#FAF9F6',
+            ink: '#1F2421',
+            muted: '#5A635D',
+            forest: '#2D5A3D',
+            'forest-soft': '#EAF2EC',
+            brick: '#B83B2E',
+            'brick-soft': '#FCEEEB',
+            line: '#E4E2DC',
+          },
+          fontFamily: {
+            serif: ['Newsreader', 'Georgia', 'serif'],
+            sans: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #FAF9F6;
+      color: #1F2421;
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    }
+    .font-editorial {
+      font-family: 'Newsreader', Georgia, serif;
+    }
+    .flow-node {
+      transition: all 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .toast-enter {
+      animation: fadeUp 0.25s ease-out forwards;
+    }
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    /* Hide scrollbar for horizontal nav on tiny screens */
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="antialiased selection:bg-forest-soft selection:text-forest">
+
+  <!-- 1. Header / Navigasi Atas -->
+  <header class="sticky top-0 z-40 bg-paper/90 backdrop-blur-md border-b border-line">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <a href="#top" class="flex items-center gap-2 shrink-0 group">
+        <span class="w-2.5 h-2.5 rounded-full bg-forest group-hover:scale-110 transition-transform"></span>
+        <span class="font-editorial font-semibold text-base sm:text-lg tracking-tight text-ink">
+          Warta Sukamanah <span class="text-muted font-normal">· Kel. 183</span>
+        </span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-5 text-sm font-medium text-muted">
+        <a href="#jalur-sampah" class="hover:text-ink transition-colors">Jalur sampah</a>
+        <a href="#ikuti-jalurnya" class="hover:text-ink transition-colors">Ikuti jalurnya</a>
+        <a href="#empat-keluarga" class="hover:text-ink transition-colors">4 Keluarga</a>
+        <a href="#edukasi" class="hover:text-ink transition-colors">Edukasi</a>
+        <a href="#dokumentasi" class="hover:text-ink transition-colors">Dokumentasi</a>
+        <a href="#tim" class="hover:text-ink transition-colors">Tim</a>
+      </nav>
+
+      <button id="copyLinkBtn" onclick="copyPageLink()" class="shrink-0 inline-flex items-center gap-1.5 text-xs sm:text-sm font-medium px-3 py-1.5 rounded-full border border-line bg-white hover:border-ink/40 hover:bg-stone-50 transition-all cursor-pointer">
+        <svg class="w-3.5 h-3.5 text-muted" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1" />
+        </svg>
+        <span id="copyLinkText">Salin tautan</span>
+      </button>
+    </div>
+
+    <!-- Navigasi Mobile Horizontal -->
+    <div class="md:hidden border-t border-line/60 px-4 py-2 flex gap-4 overflow-x-auto no-scrollbar text-xs font-medium text-muted">
+      <a href="#jalur-sampah" class="shrink-0 hover:text-ink">Jalur sampah</a>
+      <a href="#ikuti-jalurnya" class="shrink-0 hover:text-ink">Ikuti jalurnya</a>
+      <a href="#empat-keluarga" class="shrink-0 hover:text-ink">4 Keluarga</a>
+      <a href="#edukasi" class="shrink-0 hover:text-ink">Edukasi</a>
+      <a href="#dokumentasi" class="shrink-0 hover:text-ink">Dokumentasi</a>
+      <a href="#tim" class="shrink-0 hover:text-ink">Tim</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 2. Hero Section -->
+    <section class="max-w-4xl mx-auto px-4 sm:px-6 pt-12 pb-14 sm:pt-20 sm:pb-20 border-b border-line">
+      <div class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.14em] text-forest bg-forest-soft px-3 py-1 rounded-full mb-6">
+        Sampah Tuntas · Pangalengan
+      </div>
+
+      <h1 class="font-editorial text-3xl sm:text-5xl lg:text-[3.4rem] leading-[1.12] font-semibold tracking-tight text-ink mb-6">
+        Tiga dari empat rumah sudah memilah, tapi plastik sisa masih berakhir di tungku
+      </h1>
+
+      <p class="text-base sm:text-xl leading-relaxed text-muted max-w-3xl mb-8">
+        Pendataan di Kp. Hegarmanah RT 04 RW 20, Desa Sukamanah, menunjukkan praktik baik pengolahan sampah organik menjadi biogas, kompos, dan pakan ikan. Namun karena belum ada layanan angkut, plastik bekas jajanan masih dibakar.
+      </p>
+
+      <div class="flex flex-wrap items-center gap-x-4 gap-y-2 text-sm text-muted border-t border-line pt-5">
+        <span class="font-medium text-ink">24 Oktober 2026 (pendataan)</span>
+        <span aria-hidden="true">·</span>
+        <span>Tim KKN Tematik Kelompok 183, Telkom University</span>
+        <span aria-hidden="true" class="hidden sm:inline">·</span>
+        <span class="text-xs bg-stone-100 px-2.5 py-0.5 rounded-full text-ink/80">Kp. Hegarmanah RT 04 RW 20</span>
+      </div>
+    </section>
+
+    <!-- 3. Bagian "Jalur sampah" (Interaktif) -->
+    <section id="jalur-sampah" class="max-w-5xl mx-auto px-4 sm:px-6 py-16 sm:py-20 border-b border-line">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+        <div class="max-w-2xl">
+          <p class="text-xs font-semibold uppercase tracking-[0.14em] text-forest mb-2">Diagram Alur Interaktif</p>
+          <h2 class="font-editorial text-3xl sm:text-4xl font-semibold text-ink mb-3">Jalur sampah rumah tangga</h2>
+          <p class="text-muted text-sm sm:text-base leading-relaxed">
+            Beginilah perjalanan sampah sehari-hari warga di Kp. Hegarmanah RT 04 RW 20. Klik tombol simulasi untuk melihat perubahan jika plastik residu dialihkan dari tungku pembakaran.
+          </p>
+        </div>
+
+        <button id="simulateBtn" onclick="toggleSimulation()" class="shrink-0 inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl font-semibold text-sm transition-all shadow-sm cursor-pointer bg-brick text-white hover:bg-brick/90">
+          <svg id="simIcon" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+          </svg>
+          <span id="simBtnText">Bagaimana kalau plastik tidak dibakar?</span>
+        </button>
+      </div>
+
+      <!-- Status Banner -->
+      <div id="simStatusBanner" class="mb-8 rounded-2xl p-4 sm:p-5 border transition-all duration-300 bg-brick-soft border-brick/20 flex items-start gap-3">
+        <div id="simStatusDot" class="w-3 h-3 rounded-full bg-brick mt-1.5 shrink-0"></div>
+        <div>
+          <p id="simStatusTitle" class="font-semibold text-brick text-sm sm:text-base">Kondisi Saat Ini (24 Oktober 2026): Residu Masih Dibakar</p>
+          <p id="simStatusDesc" class="text-xs sm:text-sm text-ink/80 mt-0.5 leading-relaxed">
+            Seluruh responden (4 dari 4 keluarga) belum memiliki layanan angkut sampah. Akibatnya, plastik bekas jajanan dan residu lainnya masih dibakar di tungku bersama kayu bakar.
+          </p>
+        </div>
+      </div>
+
+      <!-- Diagram Alur Visual -->
+      <div class="bg-white border border-line rounded-3xl p-6 sm:p-10 shadow-sm">
+        <div class="flex flex-col lg:flex-row items-stretch lg:items-center gap-4 lg:gap-5">
+          
+          <!-- Step 0: Sampah Rumah Tangga -->
+          <div class="flow-node bg-stone-50 border border-line rounded-2xl p-4 text-center lg:w-44 shrink-0">
+            <div class="text-xs uppercase tracking-wider text-muted font-semibold mb-1">Sumber</div>
+            <div class="font-editorial text-lg font-semibold text-ink">Sampah Rumah Tangga</div>
+            <div class="text-xs text-muted mt-1">&lt; 1 – 2,6 kg / 1–3 hari</div>
+          </div>
+
+          <!-- Arrow -->
+          <div class="flex justify-center lg:rotate-0 rotate-90 text-muted shrink-0">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+          </div>
+
+          <!-- Step 1: Pemilahan -->
+          <div class="flow-node bg-stone-50 border border-line rounded-2xl p-4 text-center lg:w-48 shrink-0">
+            <div class="text-xs uppercase tracking-wider text-forest font-semibold mb-1">Langkah 1</div>
+            <div class="font-editorial text-lg font-semibold text-ink">Pemilahan di Sumber</div>
+            <div class="text-xs text-muted mt-1">3 dari 4 keluarga sudah memilah</div>
+          </div>
+
+          <!-- Arrow Split -->
+          <div class="flex justify-center lg:rotate-0 rotate-90 text-muted shrink-0">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+          </div>
+
+          <!-- Branches -->
+          <div class="flex-1 flex flex-col gap-4">
+            <!-- Branch 1: Organik -->
+            <div class="flow-node bg-forest-soft/70 border border-forest/25 rounded-2xl p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div>
+                <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-forest bg-white/80 px-2 py-0.5 rounded-full mb-1.5">Sampah Organik</span>
+                <div class="font-editorial text-lg font-semibold text-ink">Pengolahan Organik Terpadu</div>
+                <p class="text-xs text-ink/75 mt-1">Dimanfaatkan menjadi <strong>Biogas</strong>, <strong>Pupuk Kompos</strong>, dan <strong>Pakan Ikan</strong>.</p>
+              </div>
+              <span class="shrink-0 inline-flex items-center gap-1 text-xs font-semibold text-forest bg-white px-3 py-1 rounded-full border border-forest/20">
+                ✓ Sudah Tuntas
+              </span>
+            </div>
+
+            <!-- Branch 2: Anorganik -->
+            <div class="border border-line rounded-2xl p-4 sm:p-5 bg-stone-50/50 space-y-3">
+              <div class="text-[11px] font-bold uppercase tracking-wider text-muted">Sampah Anorganik terbagi dua:</div>
+              
+              <!-- Sub-branch 2a: Bernilai -->
+              <div class="flow-node bg-white border border-forest/25 rounded-xl p-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                <div>
+                  <div class="font-semibold text-sm text-ink">Anorganik Bernilai (Botol Plastik &amp; Kardus)</div>
+                  <div class="text-xs text-muted mt-0.5">Dikumpulkan &amp; dijual per kg ke pengepul rongsokan.</div>
+                </div>
+                <span class="shrink-0 text-xs font-semibold text-forest">→ Pengepul</span>
+              </div>
+
+              <!-- Sub-branch 2b: Residu (Toggled by Simulation) -->
+              <div id="residuNode" class="flow-node bg-brick-soft border-2 border-brick/40 rounded-xl p-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                <div>
+                  <div id="residuTitle" class="font-semibold text-sm text-brick">Residu (Plastik Bekas Jajanan)</div>
+                  <div id="residuDesc" class="text-xs text-ink/80 mt-0.5">Masih dibakar di tungku bersama kayu bakar.</div>
+                </div>
+                <span id="residuBadge" class="shrink-0 inline-flex items-center gap-1 text-xs font-bold text-white bg-brick px-3 py-1 rounded-full">
+                  ⚠ Dibakar di Tungku
+                </span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Bagian "Ikuti jalurnya" (Tab / Stepper 4 Tahap) -->
+    <section id="ikuti-jalurnya" class="max-w-5xl mx-auto px-4 sm:px-6 py-16 sm:py-20 border-b border-line">
+      <div class="max-w-2xl mb-10">
+        <p class="text-xs font-semibold uppercase tracking-[0.14em] text-forest mb-2">Telusuri Tahapannya</p>
+        <h2 class="font-editorial text-3xl sm:text-4xl font-semibold text-ink mb-3">Ikuti jalurnya</h2>
+        <p class="text-muted text-sm sm:text-base">Pilih salah satu dari empat tahap untuk membaca temuan lapangan dari Kp. Hegarmanah RT 04 RW 20.</p>
+      </div>
+
+      <!-- Stepper Tabs -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-6">
+        <button onclick="setStep(0)" id="tab-0" class="step-tab text-left p-4 rounded-2xl border transition-all cursor-pointer bg-forest text-white border-forest shadow-sm">
+          <div class="text-xs opacity-80 font-semibold mb-1">1 / 4</div>
+          <div class="font-semibold text-sm leading-snug">Pemilahan di Sumber</div>
+        </button>
+        <button onclick="setStep(1)" id="tab-1" class="step-tab text-left p-4 rounded-2xl border transition-all cursor-pointer bg-white text-ink border-line hover:border-forest/40">
+          <div class="text-xs text-muted font-semibold mb-1">2 / 4</div>
+          <div class="font-semibold text-sm leading-snug">Pengolahan Organik Terpadu</div>
+        </button>
+        <button onclick="setStep(2)" id="tab-2" class="step-tab text-left p-4 rounded-2xl border transition-all cursor-pointer bg-white text-ink border-line hover:border-forest/40">
+          <div class="text-xs text-muted font-semibold mb-1">3 / 4</div>
+          <div class="font-semibold text-sm leading-snug">Anorganik Bernilai</div>
+        </button>
+        <button onclick="setStep(3)" id="tab-3" class="step-tab text-left p-4 rounded-2xl border transition-all cursor-pointer bg-white text-ink border-line hover:border-brick/40">
+          <div class="text-xs text-muted font-semibold mb-1">4 / 4</div>
+          <div class="font-semibold text-sm leading-snug">Residu di Tungku</div>
+        </button>
+      </div>
+
+      <!-- Stepper Content Panel -->
+      <div id="stepPanel" class="bg-white border border-line rounded-3xl p-6 sm:p-8 shadow-sm transition-all">
+        <!-- Diisi oleh JavaScript -->
+      </div>
+    </section>
+
+    <!-- 5. Bagian "4 Keluarga yang Didata" (Tabel Perbandingan) -->
+    <section id="empat-keluarga" class="max-w-5xl mx-auto px-4 sm:px-6 py-16 sm:py-20 border-b border-line">
+      <div class="max-w-2xl mb-8">
+        <p class="text-xs font-semibold uppercase tracking-[0.14em] text-forest mb-2">Rekapitulasi Baseline</p>
+        <h2 class="font-editorial text-3xl sm:text-4xl font-semibold text-ink mb-3">4 Keluarga yang Didata</h2>
+        <p class="text-muted text-sm sm:text-base">
+          Hasil wawancara dan observasi langsung pada 24 Oktober 2026 terhadap empat keluarga responden di Kp. Hegarmanah RT 04 RW 20, Desa Sukamanah.
+        </p>
+      </div>
+
+      <div class="bg-white border border-line rounded-3xl overflow-hidden shadow-sm">
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse min-w-[760px]">
+            <thead>
+              <tr class="bg-stone-50 border-b border-line text-xs uppercase tracking-wider text-muted">
+                <th class="py-4 px-5 font-semibold w-44">Aspek</th>
+                <th class="py-4 px-4 font-semibold text-ink">Responden 1 <span class="block font-normal normal-case text-muted text-[11px]">(tanpa nama)</span></th>
+                <th class="py-4 px-4 font-semibold text-ink">Responden 2 <span class="block font-normal normal-case text-muted text-[11px]">(tanpa nama)</span></th>
+                <th class="py-4 px-4 font-semibold text-ink">Keluarga Ibu Wiwin</th>
+                <th class="py-4 px-4 font-semibold text-ink">Keluarga Bapak Ghozali</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-line text-sm">
+              <tr>
+                <td class="py-3.5 px-5 font-medium text-ink bg-stone-50/40">Jumlah anggota</td>
+                <td class="py-3.5 px-4">5 orang</td>
+                <td class="py-3.5 px-4">2 orang</td>
+                <td class="py-3.5 px-4">4 orang</td>
+                <td class="py-3.5 px-4">3 orang</td>
+              </tr>
+              <tr>
+                <td class="py-3.5 px-5 font-medium text-ink bg-stone-50/40">Memilah</td>
+                <td class="py-3.5 px-4"><span class="inline-flex px-2.5 py-0.5 rounded-full text-xs font-semibold bg-forest-soft text-forest">Organik &amp; anorganik</span></td>
+                <td class="py-3.5 px-4"><span class="inline-flex px-2.5 py-0.5 rounded-full text-xs font-semibold bg-forest-soft text-forest">Organik &amp; anorganik</span></td>
+                <td class="py-3.5 px-4"><span class="inline-flex px-2.5 py-0.5 rounded-full text-xs font-semibold bg-forest-soft text-forest">Organik &amp; anorganik</span></td>
+                <td class="py-3.5 px-4"><span class="inline-flex px-2.5 py-0.5 rounded-full text-xs font-semibold bg-brick-soft text-brick">Tidak memilah</span></td>
+              </tr>
+              <tr>
+                <td class="py-3.5 px-5 font-medium text-ink bg-stone-50/40">Sampah organik</td>
+                <td class="py-3.5 px-4">Biogas, kompos, pakan ikan</td>
+                <td class="py-3.5 px-4">Biogas &amp; kompos</td>
+                <td class="py-3.5 px-4">Pupuk kompos &amp; pakan ikan</td>
+                <td class="py-3.5 px-4 text-brick">Tidak dipilah &amp; langsung dibakar</td>
+              </tr>
+              <tr>
+                <td class="py-3.5 px-5 font-medium text-ink bg-stone-50/40">Anorganik bernilai</td>
+                <td class="py-3.5 px-4">Botol dijual</td>
+                <td class="py-3.5 px-4">Botol &amp; kardus dijual ke pengepul</td>
+                <td class="py-3.5 px-4 text-brick">Sampah kering dibakar</td>
+                <td class="py-3.5 px-4 text-brick">Tidak dipilah &amp; langsung dibakar</td>
+              </tr>
+              <tr>
+                <td class="py-3.5 px-5 font-medium text-ink bg-stone-50/40">Sampah dibakar</td>
+                <td class="py-3.5 px-4 text-brick">Plastik bekas jajanan di tungku</td>
+                <td class="py-3.5 px-4 text-brick">Plastik bekas jajanan di tungku</td>
+                <td class="py-3.5 px-4 text-brick">Sampah kering (plastik jajanan, dll.)</td>
+                <td class="py-3.5 px-4 text-brick font-medium">Semua sampah (organik &amp; anorganik)</td>
+              </tr>
+              <tr>
+                <td class="py-3.5 px-5 font-medium text-ink bg-stone-50/40">Layanan angkut</td>
+                <td class="py-3.5 px-4 font-semibold text-brick">Tidak</td>
+                <td class="py-3.5 px-4 font-semibold text-brick">Tidak</td>
+                <td class="py-3.5 px-4 font-semibold text-brick">Tidak</td>
+                <td class="py-3.5 px-4 font-semibold text-brick">Tidak</td>
+              </tr>
+              <tr>
+                <td class="py-3.5 px-5 font-medium text-ink bg-stone-50/40">Perkiraan timbulan</td>
+                <td class="py-3.5 px-4">&lt; 2,6 kg per 2–3 hari</td>
+                <td class="py-3.5 px-4">&lt; 1 kg per hari</td>
+                <td class="py-3.5 px-4">&lt; 2 kg per hari</td>
+                <td class="py-3.5 px-4">&lt; 1 kg per hari</td>
+              </tr>
+              <tr>
+                <td class="py-3.5 px-5 font-medium text-ink bg-stone-50/40">Program pemerintah</td>
+                <td class="py-3.5 px-4 text-forest">Menerima sosialisasi pemilahan sampah</td>
+                <td class="py-3.5 px-4 text-forest">Menerima sosialisasi pemilahan sampah</td>
+                <td class="py-3.5 px-4 text-muted">Tidak ada</td>
+                <td class="py-3.5 px-4 text-muted">Tidak ada</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <p class="text-xs text-muted mt-3">Sumber: hasil wawancara dan observasi lapangan Kelompok 183, 24 Oktober 2026.</p>
+    </section>
+
+    <!-- 6. Bagian "Edukasi: Tungku boleh tetap menyala" -->
+    <section id="edukasi" class="max-w-4xl mx-auto px-4 sm:px-6 py-16 sm:py-20 border-b border-line">
+      <p class="text-xs font-semibold uppercase tracking-[0.14em] text-forest mb-2">Pesan Kunci Penyuluhan</p>
+      <h2 class="font-editorial text-3xl sm:text-4xl font-semibold text-ink mb-8">Edukasi: Tungku boleh tetap menyala</h2>
+
+      <blockquote class="font-editorial italic text-2xl sm:text-3xl leading-snug text-ink border-l-4 border-forest pl-5 sm:pl-7 py-2 mb-10 bg-forest-soft/40 rounded-r-2xl pr-5">
+        “Tungku boleh tetap dipakai untuk kayu bakar, tetapi jangan dicampur sampah plastik.”
+      </blockquote>
+
+      <div class="grid sm:grid-cols-2 gap-4">
+        <div class="bg-white border border-line rounded-2xl p-5 flex gap-4">
+          <div class="w-8 h-8 rounded-full bg-forest-soft text-forest font-bold text-sm flex items-center justify-center shrink-0">1</div>
+          <div>
+            <h3 class="font-semibold text-ink text-sm sm:text-base mb-1">Pisahkan plastik residu dari kayu bakar</h3>
+            <p class="text-xs sm:text-sm text-muted leading-relaxed">Sediakan wadah tersendiri untuk bungkus jajanan dan saset, jauhkan dari area tungku agar tidak ikut terbakar.</p>
+          </div>
+        </div>
+
+        <div class="bg-white border border-line rounded-2xl p-5 flex gap-4">
+          <div class="w-8 h-8 rounded-full bg-forest-soft text-forest font-bold text-sm flex items-center justify-center shrink-0">2</div>
+          <div>
+            <h3 class="font-semibold text-ink text-sm sm:text-base mb-1">Kumpulkan botol &amp; kardus untuk pengepul</h3>
+            <p class="text-xs sm:text-sm text-muted leading-relaxed">Plastik bernilai jual seperti botol, gelas plastik, dan kardus dapat dikumpulkan lalu dijual per kilogram.</p>
+          </div>
+        </div>
+
+        <div class="bg-white border border-line rounded-2xl p-5 flex gap-4">
+          <div class="w-8 h-8 rounded-full bg-forest-soft text-forest font-bold text-sm flex items-center justify-center shrink-0">3</div>
+          <div>
+            <h3 class="font-semibold text-ink text-sm sm:text-base mb-1">Salurkan residu ke titik kumpul / TPS3R</h3>
+            <p class="text-xs sm:text-sm text-muted leading-relaxed">Serahkan plastik residu ke titik kumpul sampah residu desa, bank sampah, atau fasilitas terdekat sesuai koordinasi desa.</p>
+          </div>
+        </div>
+
+        <div class="bg-white border border-line rounded-2xl p-5 flex gap-4">
+          <div class="w-8 h-8 rounded-full bg-forest-soft text-forest font-bold text-sm flex items-center justify-center shrink-0">4</div>
+          <div>
+            <h3 class="font-semibold text-ink text-sm sm:text-base mb-1">Olah sampah organik menjadi kompos / biogas</h3>
+            <p class="text-xs sm:text-sm text-muted leading-relaxed">Replikasi praktik baik warga RT 04 RW 20 untuk memanfaatkan sisa dapur menjadi kompos, biogas, dan pakan ikan.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Bagian "Dokumentasi" -->
+    <section id="dokumentasi" class="max-w-5xl mx-auto px-4 sm:px-6 py-16 sm:py-20 border-b border-line">
+      <div class="max-w-2xl mb-10">
+        <p class="text-xs font-semibold uppercase tracking-[0.14em] text-forest mb-2">Arsip Lapangan</p>
+        <h2 class="font-editorial text-3xl sm:text-4xl font-semibold text-ink mb-3">Dokumentasi</h2>
+        <p class="text-muted text-sm sm:text-base">
+          Rangkaian kegiatan pendataan dan edukasi pada 24 Oktober 2026 di Desa Sukamanah. Letakkan foto asli dengan nama file <code class="text-xs bg-stone-200/70 px-1.5 py-0.5 rounded">dok-1.jpg</code> hingga <code class="text-xs bg-stone-200/70 px-1.5 py-0.5 rounded">dok-6.jpg</code> di folder yang sama.
+        </p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Dok 1 -->
+        <figure class="bg-white border border-line rounded-2xl overflow-hidden shadow-sm">
+          <div class="aspect-[4/3] bg-stone-100 overflow-hidden">
+            <img src="dok-1.jpg" alt="Dokumentasi pengolahan sampah organik menjadi biogas" class="w-full h-full object-cover" onerror="this.src='https://placehold.co/600x450/EAF2EC/2D5A3D?text=Foto+1%3A+dok-1.jpg'" />
+          </div>
+          <figcaption class="p-4">
+            <div class="text-[11px] font-semibold text-forest uppercase tracking-wider mb-1">24 Oktober 2026 · Desa Sukamanah</div>
+            <p class="text-sm font-medium text-ink">1. Dokumentasi pengolahan sampah organik menjadi biogas</p>
+          </figcaption>
+        </figure>
+
+        <!-- Dok 2 -->
+        <figure class="bg-white border border-line rounded-2xl overflow-hidden shadow-sm">
+          <div class="aspect-[4/3] bg-stone-100 overflow-hidden">
+            <img src="dok-2.jpg" alt="Pendataan keluarga responden 1" class="w-full h-full object-cover" onerror="this.src='https://placehold.co/600x450/EAF2EC/2D5A3D?text=Foto+2%3A+dok-2.jpg'" />
+          </div>
+          <figcaption class="p-4">
+            <div class="text-[11px] font-semibold text-forest uppercase tracking-wider mb-1">24 Oktober 2026 · Desa Sukamanah</div>
+            <p class="text-sm font-medium text-ink">2. Pendataan keluarga responden 1</p>
+          </figcaption>
+        </figure>
+
+        <!-- Dok 3 -->
+        <figure class="bg-white border border-line rounded-2xl overflow-hidden shadow-sm">
+          <div class="aspect-[4/3] bg-stone-100 overflow-hidden">
+            <img src="dok-3.jpg" alt="Pendataan keluarga responden 2" class="w-full h-full object-cover" onerror="this.src='https://placehold.co/600x450/EAF2EC/2D5A3D?text=Foto+3%3A+dok-3.jpg'" />
+          </div>
+          <figcaption class="p-4">
+            <div class="text-[11px] font-semibold text-forest uppercase tracking-wider mb-1">24 Oktober 2026 · Desa Sukamanah</div>
+            <p class="text-sm font-medium text-ink">3. Pendataan keluarga responden 2</p>
+          </figcaption>
+        </figure>
+
+        <!-- Dok 4 -->
+        <figure class="bg-white border border-line rounded-2xl overflow-hidden shadow-sm">
+          <div class="aspect-[4/3] bg-stone-100 overflow-hidden">
+            <img src="dok-4.jpg" alt="Pendataan keluarga Ibu Wiwin" class="w-full h-full object-cover" onerror="this.src='https://placehold.co/600x450/EAF2EC/2D5A3D?text=Foto+4%3A+dok-4.jpg'" />
+          </div>
+          <figcaption class="p-4">
+            <div class="text-[11px] font-semibold text-forest uppercase tracking-wider mb-1">24 Oktober 2026 · Desa Sukamanah</div>
+            <p class="text-sm font-medium text-ink">4. Pendataan keluarga Ibu Wiwin</p>
+          </figcaption>
+        </figure>
+
+        <!-- Dok 5 -->
+        <figure class="bg-white border border-line rounded-2xl overflow-hidden shadow-sm">
+          <div class="aspect-[4/3] bg-stone-100 overflow-hidden">
+            <img src="dok-5.jpg" alt="Pendataan keluarga Bapak Ghozali" class="w-full h-full object-cover" onerror="this.src='https://placehold.co/600x450/EAF2EC/2D5A3D?text=Foto+5%3A+dok-5.jpg'" />
+          </div>
+          <figcaption class="p-4">
+            <div class="text-[11px] font-semibold text-forest uppercase tracking-wider mb-1">24 Oktober 2026 · Desa Sukamanah</div>
+            <p class="text-sm font-medium text-ink">5. Pendataan keluarga Bapak Ghozali</p>
+          </figcaption>
+        </figure>
+
+        <!-- Dok 6 -->
+        <figure class="bg-white border border-line rounded-2xl overflow-hidden shadow-sm">
+          <div class="aspect-[4/3] bg-stone-100 overflow-hidden">
+            <img src="dok-6.jpg" alt="Edukasi bahaya membakar sampah plastik di tungku/perapian" class="w-full h-full object-cover" onerror="this.src='https://placehold.co/600x450/FCEEEB/B83B2E?text=Foto+6%3A+dok-6.jpg'" />
+          </div>
+          <figcaption class="p-4">
+            <div class="text-[11px] font-semibold text-brick uppercase tracking-wider mb-1">24 Oktober 2026 · Desa Sukamanah</div>
+            <p class="text-sm font-medium text-ink">6. Edukasi bahaya membakar sampah plastik di tungku/perapian</p>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 8. Bagian "Tim" & Footer -->
+    <section id="tim" class="max-w-5xl mx-auto px-4 sm:px-6 py-16 sm:py-20">
+      <div class="grid md:grid-cols-2 gap-10 items-start">
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-[0.14em] text-forest mb-2">Penyusun Liputan</p>
+          <h2 class="font-editorial text-3xl sm:text-4xl font-semibold text-ink mb-4">Tim Kelompok 183</h2>
+          <p class="text-sm sm:text-base text-muted leading-relaxed mb-4">
+            KKN Tematik Sampah Tuntas LLDIKTI Wilayah IV 2026, <strong>Telkom University</strong>. Dilaksanakan bersama Pemerintah Desa Sukamanah di Kp. Hegarmanah RT 04 RW 20, Kecamatan Pangalengan, Kabupaten Bandung.
+          </p>
+          <div class="inline-block bg-white border border-line rounded-xl px-4 py-3 text-sm">
+            <span class="text-muted block text-xs uppercase tracking-wider font-semibold">Dosen Pembimbing Lapangan</span>
+            <span class="font-semibold text-ink">Agustinus Tampubolon</span>
+          </div>
+        </div>
+
+        <div class="bg-white border border-line rounded-3xl p-6 shadow-sm">
+          <div class="flex items-center justify-between mb-4">
+            <h3 class="font-semibold text-ink">Anggota Kelompok 183</h3>
+            <span class="text-xs bg-stone-100 text-muted px-2.5 py-0.5 rounded-full font-medium">6 Mahasiswa</span>
+          </div>
+          <ul class="grid sm:grid-cols-2 gap-3 text-sm">
+            <li class="p-3 rounded-xl bg-stone-50 border border-line/70">
+              <span class="font-medium text-ink block">[Nama Ketua Kelompok]</span>
+              <span class="text-xs text-muted">Ketua · NIM. [...]</span>
+            </li>
+            <li class="p-3 rounded-xl bg-stone-50 border border-line/70">
+              <span class="font-medium text-ink block">[Nama Anggota 2]</span>
+              <span class="text-xs text-muted">Anggota · NIM. [...]</span>
+            </li>
+            <li class="p-3 rounded-xl bg-stone-50 border border-line/70">
+              <span class="font-medium text-ink block">[Nama Anggota 3]</span>
+              <span class="text-xs text-muted">Anggota · NIM. [...]</span>
+            </li>
+            <li class="p-3 rounded-xl bg-stone-50 border border-line/70">
+              <span class="font-medium text-ink block">[Nama Anggota 4]</span>
+              <span class="text-xs text-muted">Anggota · NIM. [...]</span>
+            </li>
+            <li class="p-3 rounded-xl bg-stone-50 border border-line/70">
+              <span class="font-medium text-ink block">[Nama Anggota 5]</span>
+              <span class="text-xs text-muted">Anggota · NIM. [...]</span>
+            </li>
+            <li class="p-3 rounded-xl bg-stone-50 border border-line/70">
+              <span class="font-medium text-ink block">[Nama Anggota 6]</span>
+              <span class="text-xs text-muted">Anggota · NIM. [...]</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-line bg-stone-50/70 py-8">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-muted">
+      <p>© 2026 Kelompok 183 KKN Tematik Sampah Tuntas · Telkom University</p>
+      <p>Desa Sukamanah, Kec. Pangalengan, Kab. Bandung</p>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 hidden bg-ink text-white text-xs sm:text-sm font-medium px-4 py-2.5 rounded-xl shadow-lg toast-enter">
+    Tautan berhasil disalin!
+  </div>
+
+  <script>
+    // Simulasi Jalur Sampah
+    let isSimulated = false;
+
+    function toggleSimulation() {
+      isSimulated = !isSimulated;
+      const btn = document.getElementById('simulateBtn');
+      const btnText = document.getElementById('simBtnText');
+      const banner = document.getElementById('simStatusBanner');
+      const dot = document.getElementById('simStatusDot');
+      const statusTitle = document.getElementById('simStatusTitle');
+      const statusDesc = document.getElementById('simStatusDesc');
+      const node = document.getElementById('residuNode');
+      const nodeTitle = document.getElementById('residuTitle');
+      const nodeDesc = document.getElementById('residuDesc');
+      const nodeBadge = document.getElementById('residuBadge');
+
+      if (isSimulated) {
+        btn.className = 'shrink-0 inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl font-semibold text-sm transition-all shadow-sm cursor-pointer bg-forest text-white hover:bg-forest/90';
+        btnText.textContent = 'Kembalikan ke kondisi saat ini';
+
+        banner.className = 'mb-8 rounded-2xl p-4 sm:p-5 border transition-all duration-300 bg-forest-soft border-forest/25 flex items-start gap-3';
+        dot.className = 'w-3 h-3 rounded-full bg-forest mt-1.5 shrink-0';
+        statusTitle.className = 'font-semibold text-forest text-sm sm:text-base';
+        statusTitle.textContent = 'Simulasi Sampah Tuntas: Plastik Tidak Lagi Dibakar';
+        statusDesc.textContent = 'Plastik bekas jajanan dipisahkan dari kayu bakar dan disalurkan ke Bank Sampah, TPS3R, atau titik kumpul residu desa sehingga udara rumah tetap bersih dan sehat.';
+
+        node.className = 'flow-node bg-forest-soft border-2 border-forest/40 rounded-xl p-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-2';
+        nodeTitle.className = 'font-semibold text-sm text-forest';
+        nodeDesc.textContent = 'Diserahkan ke Bank Sampah / TPS3R / titik kumpul residu desa.';
+        nodeBadge.className = 'shrink-0 inline-flex items-center gap-1 text-xs font-bold text-white bg-forest px-3 py-1 rounded-full';
+        nodeBadge.textContent = '✓ Terkelola Aman';
+      } else {
+        btn.className = 'shrink-0 inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl font-semibold text-sm transition-all shadow-sm cursor-pointer bg-brick text-white hover:bg-brick/90';
+        btnText.textContent = 'Bagaimana kalau plastik tidak dibakar?';
+
+        banner.className = 'mb-8 rounded-2xl p-4 sm:p-5 border transition-all duration-300 bg-brick-soft border-brick/20 flex items-start gap-3';
+        dot.className = 'w-3 h-3 rounded-full bg-brick mt-1.5 shrink-0';
+        statusTitle.className = 'font-semibold text-brick text-sm sm:text-base';
+        statusTitle.textContent = 'Kondisi Saat Ini (24 Oktober 2026): Residu Masih Dibakar';
+        statusDesc.textContent = 'Seluruh responden (4 dari 4 keluarga) belum memiliki layanan angkut sampah. Akibatnya, plastik bekas jajanan dan residu lainnya masih dibakar di tungku bersama kayu bakar.';
+
+        node.className = 'flow-node bg-brick-soft border-2 border-brick/40 rounded-xl p-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-2';
+        nodeTitle.className = 'font-semibold text-sm text-brick';
+        nodeDesc.textContent = 'Masih dibakar di tungku bersama kayu bakar.';
+        nodeBadge.className = 'shrink-0 inline-flex items-center gap-1 text-xs font-bold text-white bg-brick px-3 py-1 rounded-full';
+        nodeBadge.textContent = '⚠ Dibakar di Tungku';
+      }
+    }
+
+    // Data Stepper 4 Tahap ("Ikuti jalurnya")
+    const stepsData = [
+      {
+        label: 'Tahap 1 dari 4',
+        badge: 'Praktik Baik',
+        badgeClass: 'bg-forest-soft text-forest',
+        title: 'Pemilahan di Sumber',
+        body: 'Sebanyak 3 dari 4 keluarga responden (kedua keluarga tanpa identitas dan keluarga Ibu Wiwin) telah memisahkan sampah organik dan anorganik sejak di rumah. Sementara itu, 1 keluarga (keluarga Bapak Ghozali) belum melakukan pemilahan sehingga masih memerlukan pendampingan.',
+        note: 'Langkah awal ini menjadi fondasi agar sampah organik tetap bersih dan bernilai guna.'
+      },
+      {
+        label: 'Tahap 2 dari 4',
+        badge: 'Bernilai Guna',
+        badgeClass: 'bg-forest-soft text-forest',
+        title: 'Pengolahan Organik Terpadu',
+        body: 'Sampah organik rumah tangga tidak berakhir di tempat pembuangan, melainkan dimanfaatkan secara produktif menjadi energi biogas, pupuk kompos, dan diberikan sebagai pakan ikan oleh warga di Kp. Hegarmanah RT 04 RW 20.',
+        note: 'Model pengolahan mandiri ini sangat potensial untuk direplikasi oleh warga lain di Desa Sukamanah.'
+      },
+      {
+        label: 'Tahap 3 dari 4',
+        badge: 'Bernilai Ekonomi',
+        badgeClass: 'bg-forest-soft text-forest',
+        title: 'Anorganik Bernilai',
+        body: 'Sampah anorganik yang masih laku jual seperti botol plastik dan kardus dikumpulkan secara terpisah oleh keluarga responden untuk dijual per kilogram ke pengepul rongsokan.',
+        note: 'Mengurangi volume timbulan sampah sekaligus memberi tambahan nilai ekonomi rumah tangga.'
+      },
+      {
+        label: 'Tahap 4 dari 4',
+        badge: 'Sasaran Edukasi',
+        badgeClass: 'bg-brick-soft text-brick',
+        title: 'Residu di Tungku',
+        body: 'Karena belum adanya layanan angkut sampah, plastik bekas jajanan masih dibakar di tungku bersama kayu bakar. Asap plastik yang dibakar pada suhu rendah mengandung dioksin, furan, karbon monoksida, dan partikel halus yang berbahaya bagi pernapasan—terutama anak-anak dan lansia.',
+        note: 'Dasar Hukum: Membakar sampah yang tidak sesuai persyaratan teknis dilarang oleh Pasal 29 ayat (1) huruf g UU Nomor 18 Tahun 2008 tentang Pengelolaan Sampah.'
+      }
+    ];
+
+    function setStep(index) {
+      // Update tab button styles
+      for (let i = 0; i < 4; i++) {
+        const tab = document.getElementById(`tab-${i}`);
+        if (i === index) {
+          const activeColor = i === 3 ? 'bg-brick text-white border-brick' : 'bg-forest text-white border-forest';
+          tab.className = `step-tab text-left p-4 rounded-2xl border transition-all cursor-pointer shadow-sm ${activeColor}`;
+          tab.querySelector('div').className = 'text-xs opacity-85 font-semibold mb-1';
+        } else {
+          const hoverColor = i === 3 ? 'hover:border-brick/40' : 'hover:border-forest/40';
+          tab.className = `step-tab text-left p-4 rounded-2xl border transition-all cursor-pointer bg-white text-ink border-line ${hoverColor}`;
+          tab.querySelector('div').className = 'text-xs text-muted font-semibold mb-1';
+        }
+      }
+
+      // Update panel content
+      const d = stepsData[index];
+      const noteBg = index === 3 ? 'bg-brick-soft/70 border-brick/20 text-brick' : 'bg-stone-50 border-line text-muted';
+      document.getElementById('stepPanel').innerHTML = `
+        <div class="flex flex-wrap items-center gap-3 mb-3">
+          <span class="text-xs font-semibold uppercase tracking-wider text-muted">${d.label}</span>
+          <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full ${d.badgeClass}">${d.badge}</span>
+        </div>
+        <h3 class="font-editorial text-2xl sm:text-3xl font-semibold text-ink mb-3">${d.title}</h3>
+        <p class="text-sm sm:text-base text-ink/85 leading-relaxed mb-5 max-w-3xl">${d.body}</p>
+        <div class="p-4 rounded-xl border text-xs sm:text-sm font-medium ${noteBg}">
+          ${d.note}
+        </div>
+      `;
+    }
+
+    // Salin tautan halaman
+    function copyPageLink() {
+      const url = window.location.href;
+      const tempInput = document.createElement('input');
+      tempInput.value = url;
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      document.execCommand('copy');
+      document.body.removeChild(tempInput);
+
+      const toast = document.getElementById('toast');
+      toast.classList.remove('hidden');
+      const btnText = document.getElementById('copyLinkText');
+      btnText.textContent = 'Disalin!';
+      setTimeout(() => {
+        toast.classList.add('hidden');
+        btnText.textContent = 'Salin tautan';
+      }, 2200);
+    }
+
+    // Inisialisasi awal
+    window.addEventListener('DOMContentLoaded', () => {
+      setStep(0);
+    });
+  </script>
+</body>
+</html>
